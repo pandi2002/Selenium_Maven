@@ -1,0 +1,9 @@
+package Pages;
+
+import org.openqa.selenium.By;
+
+public class LoginOrangeHrm {
+	By userName=By.name("username");
+	By userpwd=By.name("password");
+
+}

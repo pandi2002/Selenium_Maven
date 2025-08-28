@@ -1,0 +1,11 @@
+package snippet;
+
+public class Snippet {
+	WebDriver driver=new ChromeDriver();
+		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(5));
+		driver.get("https://accounts.saucelabs.com/am/XUI/#login/");
+		LoginSauceLabs login=new LoginSauceLabs(driver);
+		login.enterUName("Raja");
+		login.enterPWD("1243");
+}
+
